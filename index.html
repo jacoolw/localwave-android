@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LocalWave — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif;
+         max-width: 720px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.55; }
+  h1 { margin-bottom: 0.25rem; }
+  .meta { color: #666; margin-top: 0; }
+  h2 { margin-top: 2rem; }
+  code { background: rgba(127,127,127,0.15); padding: 0.1rem 0.35rem; border-radius: 4px; }
+  ul { padding-left: 1.25rem; }
+</style>
+</head>
+<body>
+
+<h1>LocalWave Privacy Policy</h1>
+<p class="meta">Last updated: 17 May 2026</p>
+
+<p>
+  LocalWave is a free Australian community radio app published by the developer
+  of <a href="https://top7.au">top7.au</a>. This policy describes what the app
+  does and doesn't do with your data. It is written to be honest and short.
+</p>
+
+<h2>Data we collect</h2>
+<p>
+  <strong>None of your data leaves your device.</strong> LocalWave does not
+  have a backend, does not run analytics, does not sell or share data, and does
+  not require an account.
+</p>
+
+<h2>Data the app uses locally</h2>
+<ul>
+  <li>
+    <strong>Approximate location</strong> (foreground only) — used to power
+    the "Nearby" tab so the app can show stations close to you on the map.
+    Granting the permission is optional; if you decline, the rest of the app
+    continues to work and the Nearby tab will simply be empty. Your location
+    is never transmitted anywhere; it is only used in-memory on your device.
+  </li>
+  <li>
+    <strong>Favourites and preferences</strong> — stored in a small local
+    database on your device (Room) and in app preferences (DataStore). This
+    data stays on your device and is included in standard Android backups
+    only if you have Google Backup enabled in your system settings.
+  </li>
+</ul>
+
+<h2>Data the app requests over the network</h2>
+<ul>
+  <li>
+    <strong>Audio streams</strong> — when you press play, the app connects
+    directly to the radio station's streaming server (e.g. StreamTheWorld,
+    SHOUTcast, community broadcaster CDNs). These connections are made by
+    Android's media framework, not via any LocalWave server. The station's
+    operator may log your IP address per their own privacy policy.
+  </li>
+  <li>
+    <strong>Station logos</strong> — the app loads station logos directly
+    from the broadcaster's website at the URL the station provides. Standard
+    HTTP request data (IP address, user agent) is visible to the station's
+    web server.
+  </li>
+  <li>
+    <strong>Google Maps tiles</strong> — the map view loads tiles from
+    Google Maps. Google's use of this data is governed by the
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+  </li>
+</ul>
+
+<h2>Third-party services</h2>
+<ul>
+  <li>
+    <strong>Google Maps SDK</strong> — used to render the map and pins.
+  </li>
+  <li>
+    <strong>Radio station streams</strong> — each station's stream is served
+    by a third party chosen by that station's operator. LocalWave does not
+    control these servers.
+  </li>
+</ul>
+
+<h2>Permissions explained</h2>
+<ul>
+  <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> — required to play radio streams.</li>
+  <li><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> — required to keep audio playing when the screen is off, with a media notification.</li>
+  <li><code>POST_NOTIFICATIONS</code> — used only to show the playback notification (play / pause / skip).</li>
+  <li><code>WAKE_LOCK</code> — used by the media player so playback isn't interrupted by the device sleeping.</li>
+  <li><code>ACCESS_COARSE_LOCATION</code> — optional, used in the foreground only, to show nearby stations.</li>
+</ul>
+
+<h2>Children</h2>
+<p>
+  LocalWave is suitable for all ages but is not directed specifically at children.
+  We do not knowingly collect personal information from anyone, including children.
+</p>
+
+<h2>Changes to this policy</h2>
+<p>
+  If this policy changes, the new version will be published at the same URL with
+  an updated "Last updated" date. Material changes will also be called out in the
+  app's release notes.
+</p>
+
+<h2>Contact</h2>
+<p>
+  Questions about this policy or your data: <a href="mailto:topsevenau@gmail.com">topsevenau@gmail.com</a>
+</p>
+
+</body>
+</html>
